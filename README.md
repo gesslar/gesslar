@@ -18,3 +18,7 @@ ones.
 
 Everything here exists because I wanted it to. If you want it too, help
 yourself.
+
+## What is happening?
+
+I started doing a C++ and idk what anything even is anymore.
